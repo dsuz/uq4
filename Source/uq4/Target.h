@@ -3,6 +3,7 @@
 #include "CoreMinimal.h"
 #include "Door.h"
 #include "Engine/StaticMeshActor.h"
+#include "Particles/ParticleSystem.h"
 #include "Target.generated.h"
 
 UCLASS()
