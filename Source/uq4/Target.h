@@ -3,8 +3,10 @@
 #include "CoreMinimal.h"
 #include "Door.h"
 #include "Engine/StaticMeshActor.h"
-#include "Particles/ParticleSystem.h"
 #include "Target.generated.h"
+
+class UNiagaraSystem;
+class UNiagaraComponent;
 
 UCLASS()
 class UQ4_API ATarget : public AStaticMeshActor
@@ -24,7 +26,7 @@ protected:
 
 public:
 	UPROPERTY(EditAnywhere)
-	TObjectPtr<UParticleSystem> DeathEffect;
+	TObjectPtr<UNiagaraSystem> DeathEffect;
 	UPROPERTY(EditAnywhere)
 	TObjectPtr<USoundCue> SFX;
 	UPROPERTY(EditAnywhere)

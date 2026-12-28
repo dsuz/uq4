@@ -1,6 +1,7 @@
 #include "Target.h"
 
 #include "Sound/SoundCue.h"
+#include "NiagaraFunctionLibrary.h"   // SpawnSystemAtLocation / SpawnSystemAttached
 #include "Kismet/GameplayStatics.h"
 #include "Kismet/KismetMathLibrary.h"
 
@@ -50,7 +51,17 @@ void ATarget::NotifyActorBeginOverlap(AActor* OtherActor)
 		}
 		if (DeathEffect)
 		{
-			UGameplayStatics::SpawnEmitterAtLocation(GetWorld(), DeathEffect, GetActorLocation(), FRotator::ZeroRotator, true, EPSCPoolMethod::AutoRelease);
+			UNiagaraFunctionLibrary::SpawnSystemAtLocation(
+				this,                    // WorldContextObject
+				DeathEffect,      // 再生する Niagara System
+				GetActorLocation(),                // 位置
+				GetActorRotation(),      // 回転
+				FVector(1.f),            // スケール
+				true,                    // bAutoDestroy: 再生完了後に破棄
+				true,                    // bAutoActivate: すぐ再生
+				ENCPoolMethod::None,     // プーリング方法
+				true        // bPreCullCheck
+			);
 		}
 		this->Destroy();
 	}

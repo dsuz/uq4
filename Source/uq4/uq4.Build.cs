@@ -8,8 +8,18 @@ public class uq4 : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore",
-			"UMG", "EnhancedInput", "GameplayCameras", "GameplayTags", "GameplayStateTreeModule", "CascadeRuntime" });
+		PublicDependencyModuleNames.AddRange(new string[] {
+			"Core",
+			"CoreUObject",
+			"Engine",
+			"InputCore",
+			"UMG",
+			"EnhancedInput",
+			"GameplayCameras",
+			"GameplayTags",
+			"GameplayStateTreeModule",
+			"Niagara"
+		});
 
 		// Uncomment if you are using Slate UI
 		// PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });
