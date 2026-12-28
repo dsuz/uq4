@@ -44,7 +44,7 @@ public:
 	UPROPERTY(EditAnywhere)
 	TObjectPtr<UAnimMontage> SlidingAnimMontage;
 	UPROPERTY(EditAnywhere) // 連射制限
-	float ShootInterval = 0.1;
+	float ShootInterval = 0.1f;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	TObjectPtr<UGameplayCameraComponent> GameplayCameraComponent;
 	virtual void Tick(float DeltaTime) override;
