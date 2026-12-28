@@ -1,7 +1,7 @@
 #include "Target.h"
 
 #include "Sound/SoundCue.h"
-#include "NiagaraFunctionLibrary.h"   // SpawnSystemAtLocation / SpawnSystemAttached
+#include "NiagaraFunctionLibrary.h"
 #include "Kismet/GameplayStatics.h"
 #include "Kismet/KismetMathLibrary.h"
 

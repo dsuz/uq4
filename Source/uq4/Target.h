@@ -6,7 +6,6 @@
 #include "Target.generated.h"
 
 class UNiagaraSystem;
-class UNiagaraComponent;
 
 UCLASS()
 class UQ4_API ATarget : public AStaticMeshActor
